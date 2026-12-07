@@ -1,0 +1,36 @@
+:root {
+  --color-iris: #4d5ae5;
+  --color-ocean: #404bbf;
+  --color-slate: #434455;
+  --color-navy-blue: #2e2f42;
+  --color-white: #ffffff;
+  --color-cloud: #f4f4fd;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--color-slate);
+}
+
+.logo {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-navy-blue);
+}
+
+.logo-accent {
+  color: var(--color-iris);
+}
+
+.block-title {
+  font-size: 36px;
+  line-height: 1.11;
+  color: var(--color-navy-blue);
+}

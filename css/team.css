@@ -1,0 +1,14 @@
+.team {
+  background-color: var(--color-cloud);
+}
+
+.team-card {
+  background-color: var(--color-white);
+}
+
+.team-name {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--color-navy-blue);
+}
