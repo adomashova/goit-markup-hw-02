@@ -2,6 +2,11 @@
   background-color: var(--color-cloud);
 }
 
+.team-list {
+  list-style: none;
+  padding-left: 0;
+}
+
 .team-card {
   background-color: var(--color-white);
 }
@@ -11,4 +16,10 @@
   font-size: 20px;
   line-height: 1.2;
   color: var(--color-navy-blue);
+  text-align: center;
+}
+
+.team-position {
+  color: var(--color-slate);
+  text-align: center;
 }

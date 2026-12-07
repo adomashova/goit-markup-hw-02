@@ -1,4 +1,5 @@
 .hero {
+  text-align: center;
   background-color: var(--color-navy-blue);
 }
 

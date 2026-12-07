@@ -1,3 +1,8 @@
+.portfolio-list {
+  list-style: none;
+  padding-left: 0;
+}
+
 .portfolio-title {
   font-weight: 500;
   font-size: 20px;
